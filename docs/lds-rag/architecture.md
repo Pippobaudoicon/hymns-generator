@@ -1,3 +1,5 @@
+> Legacy: this in-repo RAG module is superseded by ../rag-chat (app) and ../lds-scraper (corpus pipeline). Kept for reference.
+
 # LDS RAG Tool — Architecture & Stack
 
 ## Design principle

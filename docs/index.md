@@ -86,7 +86,7 @@ The project follows clean architecture principles:
 
 ## Next Steps
 
-- [API Reference](api-reference.md) - Detailed API documentation
-- [Configuration](configuration.md) - Configuration options
-- [Development](development.md) - Development guide
-- [Deployment](deployment.md) - Deployment instructions
+- API Reference - Detailed API documentation
+- Configuration - Configuration options
+- Development - Development guide
+- Deployment - Deployment instructions

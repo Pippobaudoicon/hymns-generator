@@ -32,11 +32,19 @@ theme:
 
 nav:
   - Home: index.md
-  - API Reference: api-reference.md
-  - Configuration: configuration.md
-  - Development: development.md
-  - Deployment: deployment.md
-  - Contributing: contributing.md
+  - PWA/offline:
+      - PWA Setup: pwa-setup.md
+      - Offline Functionality: offline-functionality.md
+      - PWA Offline Fixes: pwa-offline-fixes.md
+  - Features:
+      - Sunday Date Tracking: sunday-date-tracking.md
+  - Architecture:
+      - Implementation Summary: IMPLEMENTATION_SUMMARY.md
+  - LDS RAG (legacy):
+      - Overview: lds-rag/overview.md
+      - Architecture: lds-rag/architecture.md
+      - Data Sources: lds-rag/data-sources.md
+      - Build Plan: lds-rag/build-plan.md
 
 markdown_extensions:
   - pymdownx.highlight:

@@ -30,7 +30,7 @@ When you request hymns without specifying a date, the system automatically:
 
 ### Date Calculation Logic
 
-The [`get_next_sunday()`](../utils/date_utils.py:8) function:
+The [`get_next_sunday()`](../utils/date_utils.py) function:
 - If today is Sunday → returns today at midnight
 - If today is Monday-Saturday → returns the upcoming Sunday at midnight
 - Always returns the date at 00:00:00 (start of day)
@@ -77,7 +77,7 @@ GET /api/v1/get_hymns_smart?ward_name=MyWard&selection_date=2024-12-22
 
 ## Database Schema
 
-The [`HymnSelection`](../database/models.py:23) model now has separate columns for tracking dates:
+The [`HymnSelection`](../database/models.py) model now has separate columns for tracking dates:
 
 ```python
 class HymnSelection(Base):
@@ -109,12 +109,12 @@ Created [`utils/date_utils.py`](../utils/date_utils.py) with:
 
 ### 2. History Service Updates
 Updated [`database/history_service.py`](../database/history_service.py):
-- [`get_smart_hymns()`](../database/history_service.py:69) - Uses next Sunday by default
-- [`save_selection()`](../database/history_service.py:145) - Stores Sunday date
+- [`get_smart_hymns()`](../database/history_service.py) - Uses next Sunday by default
+- [`save_selection()`](../database/history_service.py) - Stores Sunday date
 
 ### 3. API Route Updates
 Updated [`api/routes/hymns.py`](../api/routes/hymns.py):
-- [`get_hymns_smart()`](../api/routes/hymns.py:66) - Calculates next Sunday when date not provided
+- [`get_hymns_smart()`](../api/routes/hymns.py) - Calculates next Sunday when date not provided
 
 ## Benefits
 

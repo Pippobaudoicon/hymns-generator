@@ -157,7 +157,7 @@ python scripts/generate_icons.py
 python app.py
 ```
 
-For detailed PWA setup instructions, see [PWA-SETUP.md](PWA-SETUP.md).
+For detailed PWA setup instructions, see [PWA-SETUP.md](docs/pwa-setup.md).
 
 ### 🔐 Authentication Endpoints
 

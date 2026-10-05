@@ -15,7 +15,7 @@ Created reusable JavaScript components in `/static/js/components/`:
 - **user-menu.js** - Shared user menu component
 
 ### 2. Backend API Enhancements
-- Added `PaginatedHymnList` model
+- Added `PaginatedHymnList` model with `hymns`, `total`, `page`, `page_size`, and `total_pages` fields
 - Added `get_all_hymns()` service method
 - New API endpoints:
   - `GET /api/v1/all` - Get all hymns with pagination
@@ -45,7 +45,7 @@ Created reusable JavaScript components in `/static/js/components/`:
 - Audio playback with playlist support
 - Grid/List view toggle
 - Hymn details modal
-- Keyboard shortcuts
+- Keyboard shortcuts: Space for play/pause, Left/Right arrows for previous/next track, Up/Down arrows for volume
 - Offline support
 
 ### Audio Player
