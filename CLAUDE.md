@@ -2,27 +2,26 @@
 
 ## What this repo is
 
-A FastAPI app serving two purposes:
+A Cloudflare Worker (Hono + D1) serving the frontend in `public/`. The FastAPI code (`app.py`, `api/`, `auth/`, `database/`, `hymns/`, `rag/`) is the previous backend, kept for reference only.
 
 1. **Italian Hymns API** — smart hymn selection for LDS wards in Italy. Existing, production. See `README.md`.
-2. **LDS RAG Tool (legacy)** — the in-repo `rag/` package and `/rag` page remain for reference. This module is superseded by `../rag-chat` (app) and `../lds-scraper` (corpus pipeline); all new RAG work goes to those repos. See `docs/lds-rag/` for historical context.
+2. **LDS RAG Tool (legacy)** — the in-repo `rag/` package remains for reference. This module is superseded by `../rag-chat` (app) and `../lds-scraper` (corpus pipeline); all new RAG work goes to those repos. See `docs/lds-rag/` for historical context.
 
 ## Stack
 
-- **Framework**: FastAPI (Python 3.10+)
-- **Database**: SQLAlchemy (SQLite dev / Postgres prod)
+- **Framework**: Hono on Cloudflare Workers (`src/`)
+- **Database**: D1, schema in `migrations/`
 - **Auth**: JWT-based, role hierarchy (superadmin → area → stake → ward)
-- **Process manager**: PM2 (`ecosystem.config.js`)
 - **Deployment**: `lds.tommasolopiparo.com`
 
 ## Key commands
 
 ```bash
-make install       # install deps
-make run           # dev server
-make test          # run tests
-make lint          # lint + format check
-python cli.py db init   # init DB
+pnpm install
+pnpm dev           # needs JWT_SECRET in .dev.vars
+pnpm typecheck
+pnpm run deploy
+npx wrangler d1 migrations apply strumenti-lds --local   # or --remote
 ```
 
 ## LDS RAG legacy reference
@@ -37,9 +36,6 @@ For historical context, read `docs/lds-rag/` in this order:
 
 ## Conventions
 
-- Routes go in `api/routes/`, registered in `app.py`
-- Business logic goes in a dedicated module folder (e.g. `rag/`)
-- Scripts go in `scripts/`
-- Static pages go in `static/` (HTML + CSS + vanilla JS, matching existing style)
-- Tests go in `tests/`
+- Routes go in `src/index.ts`, hymn selection rules in `src/hymns.ts`
+- Pages go in `public/`, their assets in `public/static/` (HTML + CSS + vanilla JS, matching existing style)
 - Commit style: `feat:`, `fix:`, `chore:`, `docs:`

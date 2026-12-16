@@ -140,3 +140,7 @@ temp/
 # Node (for PM2)
 node_modules/
 package-lock.json
+
+# Cloudflare
+.wrangler/
+.dev.vars

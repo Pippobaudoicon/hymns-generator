@@ -1,7 +1,7 @@
 // Service Worker for Strumenti LDS PWA
-const CACHE_NAME = 'strumenti-lds-v6';
-const RUNTIME_CACHE = 'strumenti-lds-runtime-v6';
-const HYMNS_CACHE = 'strumenti-lds-hymns-v6';
+const CACHE_NAME = 'strumenti-lds-v7';
+const RUNTIME_CACHE = 'strumenti-lds-runtime-v7';
+const HYMNS_CACHE = 'strumenti-lds-hymns-v7';
 
 // Assets to cache on install
 const PRECACHE_ASSETS = [

@@ -2,7 +2,7 @@
   "name": "Strumenti LDS - Chiesa di Gesù Cristo",
   "short_name": "Strumenti LDS",
   "description": "Applicazione con strumenti per la Chiesa di Gesù Cristo dei Santi degli Ultimi Giorni",
-  "start_url": "/static/dashboard.html",
+  "start_url": "/dashboard",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#003f87",
@@ -90,7 +90,7 @@
       "name": "Amministrazione",
       "short_name": "Admin",
       "description": "Accedi all'area amministrazione",
-      "url": "/static/admin.html",
+      "url": "/admin",
       "icons": [
         {
           "src": "/static/icons/icon-192x192.png",
