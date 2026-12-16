@@ -7,6 +7,6 @@
   // /login, /dashboard, /hymns, /hymn-player, /admin and /static/* are served straight from public/
   "assets": { "directory": "./public" },
   "d1_databases": [{ "binding": "DB", "database_name": "strumenti-lds", "database_id": "524a2cd0-8b2e-44f6-9d19-c3b53249132f" }],
-  "routes": [{ "pattern": "lds.tommasolopiparo.com/*", "zone_name": "tommasolopiparo.com" }],
+  "routes": [{ "pattern": "lds.tommasolopiparo.com", "custom_domain": true }],
   "observability": { "enabled": true }
 }
