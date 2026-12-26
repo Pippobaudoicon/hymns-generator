@@ -5,7 +5,7 @@
 A FastAPI app serving two purposes:
 
 1. **Italian Hymns API** — smart hymn selection for LDS wards in Italy. Existing, production. See `README.md`.
-2. **LDS RAG Tool (legacy)** — the in-repo `rag/` package and `/rag` page remain for reference. This module is superseded by `../rag-chat` (app) and `../lds-scraper` (corpus pipeline); all new RAG work goes to those repos. See `docs/lds-rag/` for historical context.
+2. **LDS RAG Tool (legacy)** — the in-repo `rag/` package and `/rag` page remain for reference. This module is superseded by `../chatlds` (app) and `../lds-scraper` (corpus pipeline); all new RAG work goes to those repos. See `docs/lds-rag/` for historical context.
 
 ## Stack
 
@@ -27,7 +27,7 @@ python cli.py db init   # init DB
 
 ## LDS RAG legacy reference
 
-New RAG work belongs in `../rag-chat` (app) and `../lds-scraper` (corpus pipeline). The in-repo module is legacy.
+New RAG work belongs in `../chatlds` (app) and `../lds-scraper` (corpus pipeline). The in-repo module is legacy.
 
 For historical context, read `docs/lds-rag/` in this order:
 1. `overview.md` — goals and what it does
