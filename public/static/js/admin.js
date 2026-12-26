@@ -257,7 +257,7 @@ function showCreateUserModal() {
             </div>
             <div class="form-group">
                 <label for="newPassword">Password *</label>
-                <input type="password" id="newPassword" required minlength="6" placeholder="Minimo 6 caratteri">
+                <input type="password" id="newPassword" required minlength="8" placeholder="Minimo 8 caratteri">
             </div>
             <div class="form-group">
                 <label for="newRole">Ruolo *</label>
@@ -337,7 +337,7 @@ async function editUser(userId) {
             </div>
             <div class="form-group">
                 <label for="editPassword">Nuova Password (lascia vuoto per non cambiare)</label>
-                <input type="password" id="editPassword" minlength="6">
+                <input type="password" id="editPassword" minlength="8">
             </div>
         </form>
     `, `
